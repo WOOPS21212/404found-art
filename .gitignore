@@ -1,0 +1,93 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files (keep .env.example as template)
+.env
+.env*.local
+.env.development
+.env.production
+!.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Portfolio & Blog Platform specific
+
+# Documentation - exclude all .md files except README.md
+*.md
+!README.md
+
+# Screenshots (can be regenerated)
+/screenshots-of-site
+
+# Task ID Files - exclude all task documentation
+/01_taskID_Files
+
+# Development documentation (not project source)
+/docs/
+
+# Template reference (not project source)
+/tailwind-plus-studio/
+
+# Local dev scripts
+*.sh
+
+# Temporary files
+nul
+*.tmp
+*.log
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Claude Code - exclude all AI assistant configuration
+.claude/
+claude-*.md
+CLAUDE.md
+HANDOFF-TO-CLAUDE-CODE.md
+RESUME-CLAUDE-CODE.md
+01_start-claude-code*
+
+# Reference/testing directories (not project source)
+/01-HTML-PAGES/
+/houdini-testing-mcp/
